@@ -120,14 +120,13 @@ body {
   transform: scaleX(0);
   transition: transform 0.2s;
 }
-
-.navbar-link:hover,
-.navbar-link.active {
-  color: var(--gold);
-}
 .navbar-link:hover::after,
 .navbar-link.active::after {
   transform: scaleX(1);
+}
+.navbar-link:hover,
+.navbar-link.active {
+  color: var(--gold);
 }
 
 .navbar-wrapper {
